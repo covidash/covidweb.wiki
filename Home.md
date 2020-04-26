@@ -14,7 +14,14 @@ Welcome to the covidweb wiki!
 2. Inserted jQuery Javascript Library using CDN
 3. Converted Csv Covid-19 Data to JavaScriptObjectNotation(JSON)
 4. Created data variable holding all the JSON data
-5. Created table with class
-6. Created variable myTable and used htmlson to project data variable as the data for the table
-7. Customized Certain Headers: Province-------Province/State
+5. Created Functions and For Loops to get the headers and data
+6. Used variables to create th, tr and td elements and add them to the table
+**_Day 3, April 23:_** Today Mritik decided to work on the index.html page create graphs with newer data(April 21 2020)
+1. Watched Mr. Hoel's video
+2. Downloaded April 21 data from John Hopkins and saved it as 04-21-2020.csv
+3. Changed my converts.py to read the new csv file and changed the templist elements as elements were rearranged in the list
+4. Did some data wrangling in excel and eliminated data with commas 
+5. Experimented with circle radius in convert.py to get the best size data circles
+6. Using terminal, I ran my converts.py and got the leaflet code from leaf.txt
+7. Pasted the leaflet code into the correct functions to create the graphs
 
