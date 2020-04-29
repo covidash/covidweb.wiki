@@ -35,7 +35,7 @@ Welcome to the covidweb wiki!
 6. Then I created functions to filter the data using the filter property and returned the filtered data
 Overall, I managed to almost complete the index.html page and the website has an excellent sort and search ability. Next steps in the future include error checking for the search, such as if lower case or upper case letters are entered that don't match the format of the table.
 
-**Robbie - April 27th,**
+_**Robbie - April 27th,**_
 
 Today I worked on adding information to the detail page.
 1) I researched information on the Coronavirus (facts and how to prevent the spread)
