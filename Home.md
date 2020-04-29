@@ -1,6 +1,6 @@
 Welcome to the covidweb wiki!
 # **Daily Blog**
-**_Day 1, April 18:_** Today, my partner and I completed our GitHub setup and did the following tasks.
+**_Mritik and Robbie - April 18:_** Today, my partner and I completed our GitHub setup and did the following tasks.
 
 1. Created an organization and shared with partner
 2. Created a repository
@@ -9,7 +9,7 @@ Welcome to the covidweb wiki!
 5. Wrote our first wiki
 6. Blended existing designs to plan a wonderful collaborative covid-19 dashboard
 
-**_Day 2, April 21:_** Today Mritik decided to work on the index.html page to generate an actual data table and make it searchable by following these steps.
+**_Mritik - April 21:_** Today Mritik decided to work on the index.html page to generate an actual data table and make it searchable by following these steps.
 1. Did Extensive research on w3schools and stackexchange
 2. Inserted jQuery Javascript Library using CDN
 3. Converted Csv Covid-19 Data to JavaScriptObjectNotation(JSON)
@@ -17,7 +17,7 @@ Welcome to the covidweb wiki!
 5. Created Functions and For Loops to get the headers and data
 6. Used variables to create th, tr and td elements and add them to the table
 
-**_Day 3, April 23:_** Today Mritik and Robbie worked on the index.html page create graphs with newer data(April 21 2020)
+**_Mritik and Robbie - April 23:_** Today Mritik and Robbie worked on the index.html page create graphs with newer data(April 21 2020)
 1. We both watched Mr. Hoel's video
 2. We both downloaded April 21 data from John Hopkins and saved it as 04-21-2020.csv
 3. Robbie changed the converts.py to read the new csv file and changed the templist elements as elements were rearranged in the list
@@ -26,7 +26,7 @@ Welcome to the covidweb wiki!
 6. Using terminal, Robbie ran the converts.py and got the leaflet code from leaf.txt
 7. Robbie pasted the leaflet code into the correct functions to create the graphs
 
-**_Day 4, April 26:_** Today Mritik worked on the index.html page to make the data table searchable and sortable
+**_Mritik - April 26:_** Today Mritik worked on the index.html page to make the data table searchable and sortable
 1. I did extensive research on how to use the filter property and how to sort json data
 2. Then I worked on creating 2 selects for the sort function
 3. Then I created the sort function and some variables with the entered select value
