@@ -1,4 +1,7 @@
 **_Mritik - April 26:_** Today Mritik worked on the index.html page to make the data table searchable and sortable
+
+## Summary
+
 1. I did extensive research on how to use the filter property and how to sort json data
 2. Then I worked on creating 2 selects for the sort function
 3. Then I created the sort function and some variables with the entered select value
