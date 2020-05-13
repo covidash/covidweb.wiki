@@ -5,4 +5,9 @@
 4. Then I sorted by the given property's in the data and created if statements to execute the sort by checking if one property was greater than or less than another and sorting based on ascending and descending
 5. Then I worked on searching and created variables with the search input 
 6. Then I created functions to filter the data using the filter property and returned the filtered data
-Overall, I managed to almost complete the index.html page and the website has an excellent sort and search ability. Next steps in the future include error checking for the search, such as if lower case or upper case letters are entered that don't match the format of the table.
+
+## Contribution to the Website
+This search and sort feature hugely improves the website's usefulness and usability. It makes the existing data table a lot more navigable and easy to use. It provides good value to user looking for specific information and provides the most wanted and useful information at the top of the table. 
+
+## Next Steps
+Next steps in the future include error checking for the search, such as if lower case or upper case letters are entered that don't match the format of the table. Also if possible, to try and allow United States to be passed as US and found in the table. Add more to the sort feature and allow it to completely sort alphabetically including the Admin2 and province/state.
