@@ -1,5 +1,5 @@
 **_Mritik and Robbie - April 27:_** Today, my partner and I created some avatars and uploaded them and some information on our about page.
-
+## Summary
 1. We both went to avatarmaker.com
 2. We created avatars for ourselves
 3. We saved the avatars and uploaded them to github
