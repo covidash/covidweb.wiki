@@ -16,6 +16,7 @@ _Mritik Extra Work_
 5. Mritik realized he had to do a lot of data wrangling but he gave up
 
 ## Contribution to the Website
-
+The choropleth map is beneficial to our covid-19 dashboard because it provides a clearer visual representation of important data. The map improves the dashboard's visual appeal and benefits users in Canada by providing their most needed or wanted data. 
 
 ## Next Steps
+Some next steps to further improve the dashboard would be to try and do some data wrangling or get Mr. Hoel's help to get the US choropleth map working. Also try to change the color scheme to improve the map.
