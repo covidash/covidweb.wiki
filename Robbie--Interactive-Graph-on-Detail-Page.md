@@ -6,5 +6,6 @@ The interactive bar graph on the detail page has the countries with the highest 
 1) I finished the CSS for the graph. I made the two graphs different colours and each bar has a different length. The length of the graph depends on the number of cases.
 
 2) I collected the correct data from John Hopkins University and put it into the code. The data is the number of cases in the given country or province, which affects the length of the graph. 
+_Unfortunately the graph is not made using a for loop but is hard-coded_
 
 ## Contribution to the Website
